@@ -1,0 +1,67 @@
+[
+    {
+        "key": "group_two_column_block",
+        "title": "Two Column Roofing Block",
+        "fields": [
+            {
+                "key": "field_roofing_advice_posts",
+                "label": "Roofing Advice Posts",
+                "name": "roofing_advice_posts",
+                "type": "relationship",
+                "instructions": "Select Advice posts to display in the Roofing Advice column.",
+                "required": 0,
+                "post_type": [
+                    "advice"
+                ],
+                "taxonomy": "",
+                "filters": [
+                    "search"
+                ],
+                "elements": [
+                    "featured_image"
+                ],
+                "min": 0,
+                "max": 3,
+                "return_format": "object"
+            },
+            {
+                "key": "field_roofing_expert_posts",
+                "label": "Ask The Expert Posts",
+                "name": "roofing_expert_posts",
+                "type": "relationship",
+                "instructions": "Select Ask The Expert posts to display in the Expert column.",
+                "required": 0,
+                "post_type": [
+                    "ask_the_expert"
+                ],
+                "taxonomy": "",
+                "filters": [
+                    "search"
+                ],
+                "elements": [
+                    "featured_image"
+                ],
+                "min": 0,
+                "max": 3,
+                "return_format": "object"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "page"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "acf_after_title",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": "",
+        "active": true,
+        "description": "Block for Roofing Advice and Ask The Expert posts"
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "key": "group_roofing_cta_block",
+        "title": "Roofing CTA Block",
+        "fields": [
+            {
+                "key": "field_cta_heading",
+                "label": "CTA Heading",
+                "name": "cta_heading",
+                "type": "text",
+                "instructions": "Enter the heading for the call-to-action section.",
+                "required": 1,
+                "default_value": "Need Help With a Roofing Project? Call Today",
+                "placeholder": "Enter heading here"
+            },
+            {
+                "key": "field_cta_text",
+                "label": "CTA Text",
+                "name": "cta_text",
+                "type": "textarea",
+                "instructions": "Enter the supporting text under the heading.",
+                "required": 0,
+                "default_value": "Get expert advice and a free no-obligation quote for your flat or pitched roof. Honest pricing, no hidden costs, and professional service from start to finish.",
+                "placeholder": "Enter CTA supporting text"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "post_type",
+                    "operator": "==",
+                    "value": "page"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "acf_after_title",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true,
+        "description": "Block for Roofing CTA section"
+    }
+]
